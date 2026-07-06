@@ -1,0 +1,13 @@
+2026-07-06 15:13:18 | INFO     | __main__ | Phase 1/3: Passive enumeration started
+2026-07-06 15:13:19 | INFO     | modules.passive | HackerTarget  : 38 subdomains found
+2026-07-06 15:13:19 | WARNING  | modules.passive | crt.sh returned HTTP 502
+2026-07-06 15:13:19 | INFO     | modules.passive | urlscan.io   : 3 subdomains found
+2026-07-06 15:13:28 | WARNING  | modules.passive | AlienVault OTX returned HTTP 429
+2026-07-06 15:13:40 | ERROR    | modules.passive | Passive source rapiddns failed: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?
+2026-07-06 15:13:40 | INFO     | __main__ | Passive phase complete: 39 unique subdomains
+2026-07-06 15:13:40 | INFO     | __main__ | Phase 2/3: Active brute-force enumeration started
+2026-07-06 15:13:40 | INFO     | modules.active | Active enumeration with 228 candidates
+2026-07-06 15:14:09 | INFO     | modules.active | Active enumeration: 4 subdomains resolved
+2026-07-06 15:14:09 | INFO     | __main__ | Active phase complete: 4 unique subdomains
+2026-07-06 15:14:09 | INFO     | __main__ | Total unique subdomains discovered: 40
+2026-07-06 15:14:09 | INFO     | __main__ | Phase 3/3: DNS resolution and HTTP validation
